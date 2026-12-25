@@ -1,6 +1,7 @@
 name: macOS Build
 run-name: Build MacOS versions of MeshAgent
 on:
+  workflow_dispatch:
   push:
     branches: ['**']
   pull_request:
